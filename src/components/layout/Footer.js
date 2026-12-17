@@ -1,4 +1,5 @@
 import React, { useState } from "react";
+import { contactLinks } from "utils/siteConfig";
 
 const Footer = () => {
   const [formData, setFormData] = useState({
@@ -16,11 +17,14 @@ const Footer = () => {
   ];
 
   const socialLinks = [
-    { title: "EMAIL", href: "https://example.com" },
-    { title: "TWITTER", href: "https://example.com" },
-    { title: "LINKEDIN", href: "https://example.com" },
-    { title: "INSTAGRAM", href: "https://example.com" },
-  ];
+    {
+      title: "EMAIL",
+      href: contactLinks.email && `mailto:${contactLinks.email}`,
+    },
+    { title: "TWITTER", href: contactLinks.twitter },
+    { title: "LINKEDIN", href: contactLinks.linkedin },
+    { title: "INSTAGRAM", href: contactLinks.instagram },
+  ].filter(({ href }) => href);
 
   const scrollToSection = (id) => {
     if (typeof window === "undefined") return;

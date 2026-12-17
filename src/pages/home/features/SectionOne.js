@@ -4,9 +4,9 @@ import { the_grid } from "utils/bannerGrid";
 
 const SectionOne = () => {
   // Separate the first two cards for the top row
-  const aiCard = the_grid[0]; // AI & Intelligent Automation
+  const aiCard = the_grid[0]; // AI-Driven Development
   const designCard = the_grid[1]; // Product Design
-  const bottomCards = the_grid.slice(2); // Remaining 3 cards
+  const bottomCards = the_grid.slice(2); // Remaining cards: a row of 3, then a row of 2
   const showCardButtons = false;
 
   const ArrowIcon = () => (
@@ -62,7 +62,7 @@ const SectionOne = () => {
         <div className="hidden elg:block">
           {/* Top Row: Large AI Card + Product Design Card */}
           <div className="flex gap-6 mb-6">
-            {/* AI & Intelligent Automation - Large Card with Dual Sections */}
+            {/* AI-Driven Development - Large Card with Dual Sections */}
             <motion.div
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
@@ -178,8 +178,8 @@ const SectionOne = () => {
             </motion.div>
           </div>
 
-          {/* Bottom Row: 3 Equal Cards */}
-          <div className="grid grid-cols-3 gap-6">
+          {/* Bottom Rows: 3 cards, then 2 wider cards */}
+          <div className="grid grid-cols-6 gap-6">
             {bottomCards.map((card, index) => (
               <motion.div
                 key={index}
@@ -187,7 +187,7 @@ const SectionOne = () => {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ duration: 0.6, delay: 0.2 + index * 0.1 }}
-                className={`${
+                className={`${index < 3 ? "col-span-2" : "col-span-3"} ${
                   card.bg_color
                 } rounded-[32px] p-10 relative overflow-hidden ${
                   card.backgrounds || ""

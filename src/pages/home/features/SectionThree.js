@@ -96,7 +96,7 @@ const SectionThree = () => {
 
           <div className="relative mb-8">
             <p className="text-[32px] md:text-[48px] lg:text-[56px] leading-tight font-bold bani-heading text-[#49546D]">
-              With deep expertise in AI, cloud architecture, strategic design,
+              With AI-driven development, cloud and DevOps, network security,
             </p>
             <motion.p
               aria-hidden="true"
@@ -108,13 +108,13 @@ const SectionThree = () => {
                 maskRepeat: "no-repeat",
               }}
             >
-              With deep expertise in AI, cloud architecture, strategic design,
+              With AI-driven development, cloud and DevOps, network security,
             </motion.p>
           </div>
 
           <div className="relative mb-8">
             <p className="text-[32px] md:text-[48px] lg:text-[56px] leading-tight font-bold bani-heading text-[#49546D]">
-              and platform development, Comptware is the technology partner
+              and product design, Comptware is the technology partner
             </p>
             <motion.p
               aria-hidden="true"
@@ -126,7 +126,7 @@ const SectionThree = () => {
                 maskRepeat: "no-repeat",
               }}
             >
-              and platform development, Comptware is the technology partner
+              and product design, Comptware is the technology partner
             </motion.p>
           </div>
 

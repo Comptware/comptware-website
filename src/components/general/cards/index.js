@@ -43,12 +43,12 @@ const SuccessStoryCard = ({
           {/* Images Section - Left Side */}
           <div className="flex-shrink-0">
             {isDesktop ? (
-              // Desktop Screenshot: 450px width, 250px height
+              // Desktop Screenshot: 450px wide, scales down on small screens
               <img
                 src={screenshots[0]}
                 alt={`${company} desktop screenshot`}
                 className="rounded-lg shadow-lg object-cover"
-                style={{ width: "450px", height: "250px" }}
+                style={{ width: "450px", aspectRatio: "9 / 5" }}
               />
             ) : (
               // Mobile Screenshots: 150px width, 300px height each, side by side
@@ -86,7 +86,7 @@ const SuccessStoryCard = ({
                 rel="noreferrer"
                 className="inline-flex items-center text-blue-600 hover:text-blue-800 font-medium transition-colors duration-300 group mt-6"
               >
-                View Case Study
+                Visit website
                 <svg
                   className="w-5 h-5 ml-2 transform group-hover:translate-x-1 transition-transform duration-300"
                   fill="none"

@@ -12,15 +12,14 @@ import target from "../assets/icons/target.svg";
 
 export const the_grid = [
   {
-    bg_color: "bg-[#4A90E2]",
+    bg_color: "bg-[#032343]",
     Image: app_dev_vector,
-    title: "Full-Stack Development",
-    text: "Build scalable web, mobile, and cloud systems with unified full-stack and cloud expertise for reliable performance.",
+    title: "AI-Driven Development",
+    text: "AI is at the center of how we build. Our engineers work with Claude, Gemini 4 Neon and Codex (GPT-6.3), which is why we move fast from idea to launch.",
     color: "bg-[#ffffff]",
-    text_color: "text-[#4A90E2]",
+    text_color: "text-[#032343]",
     body_color: "text-[#ffffff]",
-    header_color: "text-[#E8F4FF]",
-    backgrounds: "gridBg",
+    header_color: "text-[#F5F5F5]",
   },
   {
     bg_color: "bg-[#F1E5FF]",
@@ -35,6 +34,17 @@ export const the_grid = [
     patternBg: "/design_pattern_bg.png",
   },
   {
+    bg_color: "bg-[#4A90E2]",
+    Image: app_dev_vector,
+    title: "Full-Stack Development",
+    text: "Build scalable web, mobile, and desktop applications with one team across the whole stack.",
+    color: "bg-[#ffffff]",
+    text_color: "text-[#4A90E2]",
+    body_color: "text-[#ffffff]",
+    header_color: "text-[#E8F4FF]",
+    backgrounds: "gridBg",
+  },
+  {
     bg_color: "bg-[#032343]",
     Image: app_dev_vector,
     title: "AI & Intelligent Automation",
@@ -47,8 +57,8 @@ export const the_grid = [
   {
     bg_color: "bg-[#E5F7FF]",
     Image: cloud_vector,
-    title: "Engineering Talent Partner",
-    text: "We match startups and enterprises with vetted software engineers to build teams aligned to your roadmap and delivery pace.",
+    title: "Cloud & DevOps",
+    text: "Set up, automate, and run your cloud: infrastructure, deployment pipelines, monitoring, and scaling.",
     color: "bg-[#00B3FF]",
     text_color: "text-[#ffffff]",
     body_color: "text-[#A6A4A8]",
@@ -60,8 +70,8 @@ export const the_grid = [
     bg_color:
       "bg-[linear-gradient(180.01deg,#E9542A_-13.99%,#AB332B_156.28%,#481E21_215.76%)]",
     Image: cyber_sec_vector,
-    title: "Cyber Security Services",
-    text: "Secure your systems with end-to-end cybersecurity services, including testing, compliance, audits, and continuous threat monitoring.",
+    title: "Network & Cyber Security",
+    text: "Protect your network and systems with end-to-end security services, including testing, compliance, audits, and continuous threat monitoring.",
     color: "bg-[#E74C3C]",
     text_color: "text-[#ffffff]",
     body_color: "text-[#ffffff]",
@@ -69,13 +79,25 @@ export const the_grid = [
     backgrounds: "Frame",
     patternBg: "/cyber_sec_pattern_bg.png",
   },
+  {
+    bg_color: "bg-[#F1E5FF]",
+    Image: product_design_vector,
+    title: "Engineering Talent Partner",
+    text: "We match startups and enterprises with vetted software engineers to build teams aligned to your roadmap and delivery pace.",
+    color: "bg-[#7400FF]",
+    text_color: "text-[#ffffff]",
+    body_color: "text-[#A6A4A8]",
+    header_color: "text-[#71588D]",
+    backgrounds: "gridBg",
+    patternBg: "/design_pattern_bg.png",
+  },
 ];
 
 export const product = [
   {
     Image: diversity,
     title: "Faster Time to Market",
-    body: "Launch faster with a unified design and engineering team across platforms.",
+    body: "AI-driven development and one design and engineering team get you to launch sooner.",
     header_color: "text-[#161717]",
     body_color: "text-[#2D2F2F]",
     bg_color: "bg-[#F7F7F7]",

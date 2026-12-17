@@ -23,7 +23,6 @@ const Layout = ({ children }) => {
           <meta property="description" content={page.description} />
           <meta property="og:title" content={page.title} />
           <meta property="og:description" content={page.description} />
-          <meta property="og:image" content={page.thumbnail} />
 
           <title>{page.title}</title>
         </Head>

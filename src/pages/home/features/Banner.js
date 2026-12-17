@@ -2,6 +2,7 @@ import React from "react";
 import dynamic from "next/dynamic";
 import Button from "components/general/button/Button";
 import { bannerVideos } from "utils/videoData";
+import { aiTools } from "utils/siteConfig";
 
 // Dynamic import for VideoCarousel to optimize performance
 const VideoCarousel = dynamic(
@@ -20,29 +21,6 @@ const Banner = () => {
       target.scrollIntoView({ behavior: "smooth", block: "start" });
     }
   };
-  // Brand logos data
-  const brandLogos = [
-    {
-      name: "Airbnb",
-      src: "https://upload.wikimedia.org/wikipedia/commons/6/69/Airbnb_Logo_B%C3%A9lo.svg",
-    },
-    {
-      name: "HubSpot",
-      src: "https://upload.wikimedia.org/wikipedia/commons/3/3f/HubSpot_Logo.svg",
-    },
-    {
-      name: "Google",
-      src: "https://upload.wikimedia.org/wikipedia/commons/2/2f/Google_2015_logo.svg",
-    },
-    {
-      name: "Microsoft",
-      src: "https://upload.wikimedia.org/wikipedia/commons/4/44/Microsoft_logo.svg",
-    },
-    {
-      name: "Walmart",
-      src: "https://upload.wikimedia.org/wikipedia/commons/c/ca/Walmart_logo.svg",
-    },
-  ];
 
   return (
     <div className="relative w-full bg-[#0B0C10] overflow-hidden">
@@ -72,15 +50,14 @@ const Banner = () => {
         {/* Content Container */}
         <div className="flex flex-col justify-center items-center text-center w-full max-w-4xl h-fit z-[5] relative">
           <h1 className="text-[#ffffff] bani-heading font-bold mb-3 md:mb-5 text-[28px] 3xs:text-[30px] md:text-[48px] lg:text-[56px]">
-            Empowering your business with <br className="hidden md:block" />
-            cutting-edge <span className="text-[#3388FF]">software</span>{" "}
-            solution
+            AI-driven development that gets <br className="hidden md:block" />
+            your <span className="text-[#3388FF]">software</span> live faster
           </h1>
 
           <p className="text-[#A4A5A8] font-thin bani-title mb-10 md:mb-12 text-[16px] 3xs:text-[18px] md:text-[20px] md:max-w-[600px]">
-            Custom software built around your business. We design web, desktop,
-            and mobile applications that simplify operations, improve
-            efficiency, and support sustainable growth.
+            We put AI at the center of how we build, so we move fast. We
+            design and develop web, desktop, and mobile applications, and
+            handle cloud, DevOps, and network security too.
           </p>
 
           {/* CTA Button */}
@@ -104,25 +81,22 @@ const Banner = () => {
             />
           </div>
 
-          {/* Brand Logos Section */}
-          {/* <div className="w-full pt-[40px] flex flex-col gap-[20px] items-center">
-            <p className="text-[#2F426A] text-[12px] tracking-wider uppercase">
-              We've worked with some of your favorite brands
+          {/* AI tools we build with */}
+          <div className="w-full pt-[20px] md:pt-[40px] flex flex-col gap-[20px] items-center">
+            <p className="text-[#A4A5A8] text-[12px] tracking-wider uppercase">
+              We build with
             </p>
-
-            
-            <div className="flex flex-wrap gap-[30px] md:gap-[40px] justify-center items-center">
-              {brandLogos.map((logo, index) => (
-                <img
-                  key={index}
-                  src={logo.src}
-                  alt={logo.name}
-                  className="h-[24px] md:h-[30px] opacity-60 hover:opacity-100 transition-opacity duration-300 filter brightness-0 invert"
-                  style={{ objectFit: "contain" }}
-                />
+            <div className="flex flex-wrap gap-3 justify-center items-center">
+              {aiTools.map((tool) => (
+                <span
+                  key={tool}
+                  className="bg-white/5 backdrop-blur-sm border border-white/15 rounded-full px-5 py-2 text-white text-[14px] font-medium"
+                >
+                  {tool}
+                </span>
               ))}
             </div>
-          </div> */}
+          </div>
         </div>
 
         {/* Decorative Gradient Blob */}

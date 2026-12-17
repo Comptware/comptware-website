@@ -5,19 +5,19 @@ export default function Home() {
   return (
     <>
       <Head>
-        <title>Comptware | Software Solutions for Modern Businesses</title>
+        <title>Comptware | AI-Driven Software Development</title>
         <meta
           name="description"
-          content="Innovative software development solutions spanning mobile, web, and cloud technologies. Transform your digital vision into reality."
+          content="Comptware is an AI-driven software company. We build web, mobile and cloud products fast, and we run cloud, DevOps and network security."
         />
         <meta property="og:type" content="website" />
         <meta
           property="og:title"
-          content="Comptware | Cutting-Edge Software Development"
+          content="Comptware | AI-Driven Software Development"
         />
         <meta
           property="og:description"
-          content="Innovative software development solutions spanning mobile, web, and cloud technologies. Transform your digital vision into reality."
+          content="Comptware is an AI-driven software company. We build web, mobile and cloud products fast, and we run cloud, DevOps and network security."
         />
         {/* Uncomment and replace with your actual meta image when available */}
         {/* <meta
@@ -30,11 +30,11 @@ export default function Home() {
         <meta name="twitter:creator" content="@comptware" />
         <meta
           name="twitter:title"
-          content="Comptware | Cutting-Edge Software Development"
+          content="Comptware | AI-Driven Software Development"
         />
         <meta
           name="twitter:description"
-          content="Innovative software development solutions spanning mobile, web, and cloud technologies. Transform your digital vision into reality."
+          content="Comptware is an AI-driven software company. We build web, mobile and cloud products fast, and we run cloud, DevOps and network security."
         />
         {/* Uncomment and replace with your actual meta image when available */}
         {/* <meta
@@ -45,15 +45,11 @@ export default function Home() {
         <meta name="twitter:image:height" content="512" />
         <meta
           name="twitter:image:alt"
-          content="Comptware: Innovative software development solutions for modern businesses"
+          content="Comptware: AI-driven software development"
         />
 
         <meta name="twitter" content="summary_large_image" />
-        <meta
-          name="google-site-verification"
-          content="your-google-site-verification-code-here"
-        />
-        <link rel="apple-touch-icon" href="%PUBLIC_URL%/favicon.png" />
+        <link rel="apple-touch-icon" href="/favicon/apple-touch-icon.png" />
         <link rel="icon" href="/favicon.ico" />
       </Head>
       <main className="w-full">
