@@ -24,5 +24,17 @@ export const successStories = [
     ],
     bgColor: "#FFF6F0",
     link: "https://beautyhutafrica.com"
+  },
+  {
+    id: 3,
+    company: "FoodCourt",
+    tagline: "Food Delivery Platform",
+    description: "An online food platform in Lagos with chef-prepared meals delivered to the door. Customers order from many restaurants in one basket, in the iPhone and Android apps. FoodCourt also runs corporate meal plans and event catering.",
+    tags: ["Food Delivery", "Mobile App", "Website"],
+    screenshots: [
+      "/foodcourt-screenshot-desktop.jpg"
+    ],
+    bgColor: "#FFF1F1",
+    link: "https://getfoodcourt.com"
   }
 ];

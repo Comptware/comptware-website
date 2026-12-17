@@ -26,8 +26,6 @@ export default function Home() {
         /> */}
 
         <meta name="twitter:card" content="summary_large_image" />
-        <meta name="twitter:site" content="@comptware" />
-        <meta name="twitter:creator" content="@comptware" />
         <meta
           name="twitter:title"
           content="Comptware | AI-Driven Software Development"

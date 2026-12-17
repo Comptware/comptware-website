@@ -21,9 +21,7 @@ const Footer = () => {
       title: "EMAIL",
       href: contactLinks.email && `mailto:${contactLinks.email}`,
     },
-    { title: "TWITTER", href: contactLinks.twitter },
     { title: "LINKEDIN", href: contactLinks.linkedin },
-    { title: "INSTAGRAM", href: contactLinks.instagram },
   ].filter(({ href }) => href);
 
   const scrollToSection = (id) => {
