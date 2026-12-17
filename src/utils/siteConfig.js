@@ -1,6 +1,6 @@
 // Comptware contact details. Leave a value empty to hide its footer link.
 export const contactLinks = {
-  email: "",
+  email: "hello@comptware.com",
   twitter: "",
   linkedin: "",
   instagram: "",

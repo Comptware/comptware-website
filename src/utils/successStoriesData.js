@@ -24,17 +24,5 @@ export const successStories = [
     ],
     bgColor: "#FFF6F0",
     link: "https://beautyhutafrica.com"
-  },
-  {
-    id: 3,
-    company: "SwitCity",
-    tagline: "Creator Monetization Platform",
-    description: "A platform where creators earn directly from their fans. Creators sell subscriptions and pay-per-view posts, take tips, message fans, go live, and run paid video calls. Wallets, local payments, and creator payouts are built in.",
-    tags: ["Creator Economy", "Payments", "Live Video", "Web App"],
-    screenshots: [
-      "/switcity-screenshot-desktop.jpg"
-    ],
-    bgColor: "#F5F3FF",
-    link: "https://switcity.com"
   }
 ];

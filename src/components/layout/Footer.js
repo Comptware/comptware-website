@@ -7,7 +7,7 @@ const Footer = () => {
     email: "",
     message: "",
   });
-  const [isSubmitting, setIsSubmitting] = useState(false);
+  const [emailOpened, setEmailOpened] = useState(false);
   const [errors, setErrors] = useState({});
 
   const navigationLinks = [
@@ -59,22 +59,21 @@ const Footer = () => {
     return Object.keys(newErrors).length === 0;
   };
 
-  const handleSubmit = async (e) => {
+  // Opens the visitor's email app with the message filled in, ready to send.
+  const handleSubmit = (e) => {
     e.preventDefault();
 
     if (!validateForm()) {
       return;
     }
 
-    setIsSubmitting(true);
-
-    // Simulate form submission
-    setTimeout(() => {
-      console.log("Form submitted:", formData);
-      alert("Thank you! We'll be in touch soon.");
-      setFormData({ name: "", email: "", message: "" });
-      setIsSubmitting(false);
-    }, 1000);
+    const { name, email, message } = formData;
+    const subject = encodeURIComponent(`Website enquiry from ${name.trim()}`);
+    const body = encodeURIComponent(
+      `Name: ${name.trim()}\nEmail: ${email.trim()}\n\n${message.trim()}`
+    );
+    window.location.href = `mailto:${contactLinks.email}?subject=${subject}&body=${body}`;
+    setEmailOpened(true);
   };
 
   return (
@@ -158,11 +157,23 @@ const Footer = () => {
             {/* Submit Button */}
             <button
               type="submit"
-              disabled={isSubmitting}
-              className="w-full h-[56px] rounded-full bg-[#3388FF] hover:bg-[#2978EE] text-white font-medium text-[16px] transition-colors disabled:opacity-50 disabled:cursor-not-allowed"
+              className="w-full h-[56px] rounded-full bg-[#3388FF] hover:bg-[#2978EE] text-white font-medium text-[16px] transition-colors"
             >
-              {isSubmitting ? "Sending..." : "Send Request"}
+              Send Request
             </button>
+            {emailOpened && (
+              <p role="status" className="text-[#BEC3D0] text-sm text-center">
+                Your email app should open with your message. Press send there,
+                or write to us at{" "}
+                <a
+                  href={`mailto:${contactLinks.email}`}
+                  className="text-[#3388FF]"
+                >
+                  {contactLinks.email}
+                </a>
+                .
+              </p>
+            )}
           </form>
         </div>
       </div>
